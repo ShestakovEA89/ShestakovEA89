@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="230" viewBox="0 0 850 230" role="img" aria-labelledby="title desc">
+<title id="title">КП‑Assistant: демонстрационная строка расчёта</title>
+<desc id="desc">Крепление: 24 штуки по проекту по 185 рублей, итого 4440 рублей. Поставщик предложил 10 штук; нужно подтвердить цену и наличие на 24.</desc>
+<rect x="1" y="1" width="848" height="228" rx="14" fill="#f3f6fa" stroke="#cfdae6"/>
+<g font-family="Arial, Helvetica, sans-serif">
+<text x="24" y="37" font-size="21" font-weight="700" fill="#182638">КП‑Assistant / Материалы</text>
+<text x="826" y="35" text-anchor="end" font-size="13" fill="#435a70">Демонстрация · вымышленные данные</text>
+<rect x="24" y="56" width="802" height="125" rx="6" fill="#ffffff" stroke="#cfdae6"/>
+<path d="M30 57h790a5 5 0 0 1 5 5v38H25V62a5 5 0 0 1 5-5Z" fill="#e1eaf4"/>
+<path d="M24 100H826M179 56v125M311 56v125M439 56v125M560 56v125" stroke="#cfdae6"/>
+<g font-size="14" font-weight="700" fill="#31475e">
+<text x="39" y="83">Позиция</text><text x="194" y="83">По проекту</text><text x="326" y="83">Цена за ед.</text><text x="454" y="83">Сумма в КП</text><text x="575" y="83">Вопросы</text>
+</g>
+<g font-size="18" fill="#182638">
+<text x="39" y="141">Крепление</text><text x="194" y="141">24 шт.</text><text x="326" y="141">185 ₽</text><text x="454" y="141" font-weight="700" fill="#17487d">4 440 ₽</text>
+</g>
+<text x="575" y="127" font-size="14" fill="#435a70">В счёте 10 шт.</text>
+<text x="575" y="150" font-size="14" fill="#182638">Подтвердить цену и наличие</text><text x="575" y="168" font-size="14" fill="#182638">на все 24 шт.</text>
+<text x="24" y="209" font-size="14" fill="#435a70">Сумма в КП: количество из проекта × цена за единицу из счёта.</text>
+</g>
+</svg>
